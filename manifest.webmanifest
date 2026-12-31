@@ -1,0 +1,22 @@
+{
+  "name": "OSZ & WA Safety — SIKA/PTW & Manajemen Risiko",
+  "short_name": "OSZWA Safety",
+  "description": "Sistem SIKA / Permit to Work, L2RA, MOC, Risk Register, HAZID/HAZOP dan HSE Cares — OSZ & WA PT. Bumi Siak Pusako",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#faf6f5",
+  "theme_color": "#b9575a",
+  "lang": "id",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Lapor HSE Cares", "short_name": "HSE Cares", "url": "./?halaman=hse", "icons": [{ "src": "icon-96.png", "sizes": "96x96" }] }
+  ]
+}
